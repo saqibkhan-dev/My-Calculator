@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary SEO -->
+  <title>My Calculator - Free Online Calculator Tool</title>
+  <meta name="description" content="My Calculator is a fast, free, and easy-to-use online calculator for basic and advanced calculations. Perfect for students, developers, and everyday use.">
+  <meta name="keywords" content="calculator, online calculator, free calculator, math calculator, scientific calculator, simple calculator, My Calculator">
+  <meta name="author" content="Saqib Khan">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="logo.png">
+
+  <!-- Open Graph (Facebook, LinkedIn) -->
+  <meta property="og:title" content="My Calculator - Free Online Calculator">
+  <meta property="og:description" content="Use My Calculator for quick and accurate calculations anytime, anywhere.">
+  <meta property="og:image" content="logo.png">
+  <meta property="og:type" content="website">
+
+  <!-- Twitter SEO -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="My Calculator">
+  <meta name="twitter:description" content="Fast and simple online calculator tool.">
+  <meta name="twitter:image" content="logo.png">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="calculator">
+
+    <!-- Top bar: title left, toggle right -->
+    <div class="top-bar">
+        <div class="calc-title">My Calculator</div>
+        <div class="mode-toggle">
+            <button class="toggle-btn active" onclick="setMode('basic')" id="basicBtn">Basic</button>
+            <button class="toggle-btn" onclick="setMode('scientific')" id="sciBtn">Scientific</button>
+        </div>
+    </div>
+
+    <!-- Display -->
+    <div class="display" id="display"></div>
+
+    <!-- Buttons Grid -->
+    <div class="buttons">
+
+        <!-- Scientific Buttons -->
+        <button class="special sci hidden" onclick="insert('sin(')">sin</button>
+        <button class="special sci hidden" onclick="insert('cos(')">cos</button>
+        <button class="special sci hidden" onclick="insert('tan(')">tan</button>
+        <button class="special sci hidden" onclick="insert('Math.log10(')">log</button>
+        <button class="special sci hidden" onclick="insert('Math.log(')">ln</button>
+        <button class="special sci hidden" onclick="insert('Math.sqrt(')">√</button>
+        <button class="special sci hidden" onclick="insert('**2')">x²</button>
+        <button class="special sci hidden" onclick="insert('**')">^</button>
+        <button class="special sci hidden" onclick="insert('Math.PI')">π</button>
+        <button class="special sci hidden" onclick="toggleDeg()">Deg</button>
+
+        <!-- Basic Buttons -->
+        <button onclick="insert('7')">7</button>
+        <button onclick="insert('8')">8</button>
+        <button onclick="insert('9')">9</button>
+        <button class="operator" onclick="insert('/')">÷</button>
+        <button class="operator" onclick="insert('*')">×</button>
+
+        <button onclick="insert('4')">4</button>
+        <button onclick="insert('5')">5</button>
+        <button onclick="insert('6')">6</button>
+        <button class="operator" onclick="insert('-')">−</button>
+        <button class="operator" onclick="insert('+')">+</button>
+
+        <button onclick="insert('1')">1</button>
+        <button onclick="insert('2')">2</button>
+        <button onclick="insert('3')">3</button>
+        <button onclick="insert('.')">.</button>
+        <button class="operator equal" onclick="calculate()">=</button>
+
+        <button onclick="insert('0')">0</button>
+        <button onclick="insert('(')">(</button>
+        <button onclick="insert(')')">)</button>
+        <button class="special delete" onclick="clearDisplay()">AC</button>
+        <button class="special delete" onclick="backspace()">DEL</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
